@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full Stack & Software Developer with hands-on experience building production-ready solutions using the MERN stack <br>and AI/ML frameworks. Proficient in TypeScript, RESTful API design, LLM integration (RAG, OpenAI, LangChain), and <br>cloud deployment. Background spanning web development, machine learning, and cybersecurity with an ownership <br>mindset, strong problem-solving instincts, and eagerness to ship impactful products. Currently AI and ML intern 
+AI Full Stack & Software Developer with hands-on experience building production-ready solutions using the MERN stack <br>and AI/ML frameworks. Proficient in TypeScript, RESTful API design, LLM integration (RAG, OpenAI, LangChain), and <br>cloud deployment. Background spanning web development, machine learning, and cybersecurity with an ownership <br>mindset, strong problem-solving instincts, and eagerness to ship impactful products. Currently AI and ML intern 
 
 
 ## 🌐 Socials:
